@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T01:43:44Z",
-  "overall": "operational",
+  "updated_at": "2026-12-19T01:53:46Z",
+  "overall": "outage",
   "services": [
     {
       "name": "Slack Bot API",
@@ -1477,8 +1477,8 @@
     {
       "name": "MCP API",
       "slug": "mcp",
-      "status": "operational",
-      "uptime_90d": 100.0,
+      "status": "outage",
+      "uptime_90d": 98.89,
       "history": [
         {
           "date": "2026-09-21",
@@ -1838,7 +1838,7 @@
         },
         {
           "date": "2026-12-19",
-          "status": "operational"
+          "status": "outage"
         }
       ]
     }
